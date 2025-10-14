@@ -1,0 +1,27 @@
+img {
+  height: 400px;
+  width: 400px;
+}
+
+.container {
+  width: 2000px;
+  margin: 0 auto;
+}
+
+.item {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 10px;
+}
+
+.block1 {
+  background-color: #ffcc00;
+}
+
+.block2 {
+  background-color: #66ccff;
+}
+
+.block3 {
+  background-color: #ff6666;
+}
